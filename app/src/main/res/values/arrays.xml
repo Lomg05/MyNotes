@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thứ tự khớp DayOfWeek: MONDAY..SUNDAY -->
+    <string-array name="weekdays_long">
+        <item>Thứ Hai</item>
+        <item>Thứ Ba</item>
+        <item>Thứ Tư</item>
+        <item>Thứ Năm</item>
+        <item>Thứ Sáu</item>
+        <item>Thứ Bảy</item>
+        <item>Chủ Nhật</item>
+    </string-array>
+    <string-array name="weekdays_short">
+        <item>T2</item>
+        <item>T3</item>
+        <item>T4</item>
+        <item>T5</item>
+        <item>T6</item>
+        <item>T7</item>
+        <item>CN</item>
+    </string-array>
+
+    <!-- Thứ tự khớp enum TaskPriority -->
+    <string-array name="task_priorities">
+        <item>Thấp</item>
+        <item>Bình thường</item>
+        <item>Cao</item>
+        <item>Khẩn cấp</item>
+    </string-array>
+
+    <!-- Thứ tự khớp enum TaskStatus -->
+    <string-array name="task_statuses">
+        <item>Cần làm</item>
+        <item>Đang làm</item>
+        <item>Hoàn thành</item>
+    </string-array>
+
+    <!-- Thứ tự khớp enum ReminderOffset -->
+    <string-array name="reminder_offsets">
+        <item>Không nhắc</item>
+        <item>Đúng giờ</item>
+        <item>Trước 5 phút</item>
+        <item>Trước 15 phút</item>
+        <item>Trước 30 phút</item>
+        <item>Trước 1 giờ</item>
+        <item>Trước 1 ngày</item>
+    </string-array>
+
+    <!-- Thứ tự khớp ColorSwatches.COLORS -->
+    <string-array name="color_names">
+        <item>chàm</item>
+        <item>xanh ngọc</item>
+        <item>đỏ</item>
+        <item>cam</item>
+        <item>tím</item>
+        <item>xanh lá</item>
+        <item>xanh dương</item>
+        <item>nâu</item>
+        <item>hồng</item>
+        <item>xám xanh</item>
+    </string-array>
+</resources>

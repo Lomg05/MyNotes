@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bảng màu Material 3 (seed: indigo) – chế độ sáng -->
+<resources>
+    <color name="md_primary">#FF4355B9</color>
+    <color name="md_on_primary">#FFFFFFFF</color>
+    <color name="md_primary_container">#FFDEE0FF</color>
+    <color name="md_on_primary_container">#FF00105C</color>
+    <color name="md_secondary">#FF5B5D72</color>
+    <color name="md_on_secondary">#FFFFFFFF</color>
+    <color name="md_secondary_container">#FFE0E1F9</color>
+    <color name="md_on_secondary_container">#FF181A2C</color>
+    <color name="md_tertiary">#FF77536D</color>
+    <color name="md_on_tertiary">#FFFFFFFF</color>
+    <color name="md_tertiary_container">#FFFFD7F1</color>
+    <color name="md_on_tertiary_container">#FF2D1228</color>
+    <color name="md_error">#FFBA1A1A</color>
+    <color name="md_on_error">#FFFFFFFF</color>
+    <color name="md_error_container">#FFFFDAD6</color>
+    <color name="md_on_error_container">#FF410002</color>
+    <color name="md_background">#FFFEFBFF</color>
+    <color name="md_on_background">#FF1B1B1F</color>
+    <color name="md_surface">#FFFEFBFF</color>
+    <color name="md_on_surface">#FF1B1B1F</color>
+    <color name="md_surface_variant">#FFE3E1EC</color>
+    <color name="md_on_surface_variant">#FF46464F</color>
+    <color name="md_outline">#FF767680</color>
+    <color name="md_outline_variant">#FFC7C5D0</color>
+    <color name="md_surface_container">#FFF2EFF4</color>
+</resources>

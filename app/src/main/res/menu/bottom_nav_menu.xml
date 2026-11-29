@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ID trùng với ID destination trong nav_graph để NavigationUI tự liên kết -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_home_24"
+        android:title="@string/nav_dashboard" />
+    <item
+        android:id="@+id/notesFragment"
+        android:icon="@drawable/ic_note_24"
+        android:title="@string/nav_notes" />
+    <item
+        android:id="@+id/calendarFragment"
+        android:icon="@drawable/ic_calendar_24"
+        android:title="@string/nav_calendar" />
+    <item
+        android:id="@+id/tasksFragment"
+        android:icon="@drawable/ic_task_24"
+        android:title="@string/nav_tasks" />
+    <item
+        android:id="@+id/plansFragment"
+        android:icon="@drawable/ic_plan_24"
+        android:title="@string/nav_plans" />
+</menu>

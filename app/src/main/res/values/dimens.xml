@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thang khoảng cách dùng chung -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+
+    <!-- Chừa chỗ cho FAB ở cuối danh sách -->
+    <dimen name="list_bottom_padding">88dp</dimen>
+
+    <dimen name="empty_state_icon_size">72dp</dimen>
+    <dimen name="empty_state_max_width">420dp</dimen>
+</resources>

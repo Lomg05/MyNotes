@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <!-- 5 mục bottom navigation -->
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.mynotes.ui.screens.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard" />
+
+    <fragment
+        android:id="@+id/notesFragment"
+        android:name="com.example.mynotes.ui.screens.notes.NotesFragment"
+        android:label="@string/title_notes" />
+
+    <fragment
+        android:id="@+id/calendarFragment"
+        android:name="com.example.mynotes.ui.screens.calendar.CalendarFragment"
+        android:label="@string/title_calendar" />
+
+    <fragment
+        android:id="@+id/tasksFragment"
+        android:name="com.example.mynotes.ui.screens.tasks.TasksFragment"
+        android:label="@string/title_tasks" />
+
+    <fragment
+        android:id="@+id/plansFragment"
+        android:name="com.example.mynotes.ui.screens.plans.PlansFragment"
+        android:label="@string/title_plans" />
+
+    <!-- Màn hình phụ -->
+    <fragment
+        android:id="@+id/noteEditorFragment"
+        android:name="com.example.mynotes.ui.screens.notes.NoteEditorFragment"
+        android:label="@string/title_note_editor">
+        <argument
+            android:name="noteId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/subjectsFragment"
+        android:name="com.example.mynotes.ui.screens.subjects.SubjectsFragment"
+        android:label="@string/title_subjects" />
+
+    <fragment
+        android:id="@+id/taskEditorFragment"
+        android:name="com.example.mynotes.ui.screens.tasks.TaskEditorFragment"
+        android:label="@string/title_task_editor">
+        <argument
+            android:name="taskId"
+            android:defaultValue="0L"
+            app:argType="long" />
+        <argument
+            android:name="planId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/eventEditorFragment"
+        android:name="com.example.mynotes.ui.screens.calendar.EventEditorFragment"
+        android:label="@string/title_event_editor">
+        <argument
+            android:name="eventId"
+            android:defaultValue="0L"
+            app:argType="long" />
+        <argument
+            android:name="startAt"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/planEditorFragment"
+        android:name="com.example.mynotes.ui.screens.plans.PlanEditorFragment"
+        android:label="@string/title_plan_editor">
+        <argument
+            android:name="planId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/planDetailFragment"
+        android:name="com.example.mynotes.ui.screens.plans.PlanDetailFragment"
+        android:label="@string/title_plan_detail">
+        <argument
+            android:name="planId"
+            app:argType="long" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.mynotes.ui.screens.settings.SettingsFragment"
+        android:label="@string/title_settings" />
+
+    <fragment
+        android:id="@+id/backupFragment"
+        android:name="com.example.mynotes.ui.screens.backup.BackupFragment"
+        android:label="@string/title_backup" />
+
+    <action
+        android:id="@+id/action_global_settings"
+        app:destination="@id/settingsFragment"
+        app:launchSingleTop="true" />
+</navigation>
